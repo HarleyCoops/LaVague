@@ -16,7 +16,7 @@ beautifulsoup4==4.12.3
     # via nbconvert
 bleach[css]==6.1.0
     # via nbconvert
-certifi==2024.2.2
+certifi==2026.5.20
     # via requests
 charset-normalizer==3.3.2
     # via requests
@@ -42,11 +42,13 @@ idna==3.15
     # via requests
 ipykernel==6.29.4
     # via mkdocs-jupyter
-ipython==8.24.0
+ipython==9.14.1
     # via ipykernel
+ipython-pygments-lexers==1.1.1
+    # via ipython
 jedi==0.19.1
     # via ipython
-jinja2==3.1.4
+jinja2==3.1.6
     # via
     #   mkdocs
     #   mkdocs-material
@@ -149,8 +151,10 @@ platformdirs==4.2.1
     #   mkdocs-get-deps
 prompt-toolkit==3.0.43
     # via ipython
-psutil==5.9.8
-    # via ipykernel
+psutil==7.2.2
+    # via
+    #   ipykernel
+    #   ipython
 ptyprocess==0.7.0
     # via pexpect
 pure-eval==0.2.2
@@ -159,6 +163,7 @@ pygments==2.18.0
     # via
     #   -r requirements.in
     #   ipython
+    #   ipython-pygments-lexers
     #   mkdocs-jupyter
     #   mkdocs-material
     #   nbconvert
@@ -206,7 +211,7 @@ stack-data==0.6.3
     # via ipython
 tinycss2==1.2.1
     # via bleach
-tornado==6.5.5
+tornado==6.5.7
     # via
     #   ipykernel
     #   jupyter-client
